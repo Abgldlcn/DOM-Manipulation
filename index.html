@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple List Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simple List Manager</h1>
+
+    <div class="input-section">
+      <input type="text" id="itemInput" placeholder="Enter an item..." />
+      <button id="addbutton">Add</button>
+    </div>
+
+    <ul id="list" aria-live="polite"></ul>
+
+    <div class="actions">
+      <button id="highlightbutton">Highlight All</button>
+      <button id="removebutton" class="remove">Remove All</button>
+    </div>
+  </div>
+
+  <!-- script loaded after DOM so element lookups succeed -->
+  <script src="script.js"></script>
+</body>
+</html>
